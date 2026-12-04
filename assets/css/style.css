@@ -163,6 +163,7 @@ a {
 .hero {
     margin-top: 74px;
     display: flex;
+    align-items: center;
 }
 
 .hero__content {
