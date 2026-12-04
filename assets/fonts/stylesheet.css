@@ -1,0 +1,329 @@
+@font-face {
+    font-family: "Sora";
+    src:
+        url("Sora/Sora-Bold.woff2") format("woff2"),
+        url("Sora/Sora-Bold.woff") format("woff");
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Sora";
+    src:
+        url("Sora/Sora-Bold_1.woff2") format("woff2"),
+        url("Sora/Sora-Bold_1.woff") format("woff");
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Sora";
+    src:
+        url("Sora/Sora-BoldItalic.woff2") format("woff2"),
+        url("Sora/Sora-BoldItalic.woff") format("woff");
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Sora";
+    src:
+        url("Sora/Sora-ExtraBold.woff2") format("woff2"),
+        url("Sora/Sora-ExtraBold.woff") format("woff");
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Sora";
+    src:
+        url("Sora/Sora-ExtraBold_1.woff2") format("woff2"),
+        url("Sora/Sora-ExtraBold_1.woff") format("woff");
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Sora";
+    src:
+        url("Sora/Sora-ExtraBoldItalic.woff2") format("woff2"),
+        url("Sora/Sora-ExtraBoldItalic.woff") format("woff");
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Sora";
+    src:
+        url("Sora/Sora-ExtraLight.woff2") format("woff2"),
+        url("Sora/Sora-ExtraLight.woff") format("woff");
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Sora";
+    src:
+        url("Sora/Sora-ExtraLight_1.woff2") format("woff2"),
+        url("Sora/Sora-ExtraLight_1.woff") format("woff");
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Sora";
+    src:
+        url("Sora/Sora-ExtraLightItalic.woff2") format("woff2"),
+        url("Sora/Sora-ExtraLightItalic.woff") format("woff");
+    font-weight: 200;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Sora";
+    src:
+        url("Sora/Sora-Italic.woff2") format("woff2"),
+        url("Sora/Sora-Italic.woff") format("woff");
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Sora";
+    src:
+        url("Sora/Sora-Light.woff2") format("woff2"),
+        url("Sora/Sora-Light.woff") format("woff");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Sora";
+    src:
+        url("Sora/Sora-Light_1.woff2") format("woff2"),
+        url("Sora/Sora-Light_1.woff") format("woff");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Sora";
+    src:
+        url("Sora/Sora-LightItalic.woff2") format("woff2"),
+        url("Sora/Sora-LightItalic.woff") format("woff");
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Sora";
+    src:
+        url("Sora/Sora-Medium.woff2") format("woff2"),
+        url("Sora/Sora-Medium.woff") format("woff");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Sora";
+    src:
+        url("Sora/Sora-MediumItalic.woff2") format("woff2"),
+        url("Sora/Sora-MediumItalic.woff") format("woff");
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Sora";
+    src:
+        url("Sora/Sora-Regular.woff2") format("woff2"),
+        url("Sora/Sora-Regular.woff") format("woff");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Sora";
+    src:
+        url("Sora/Sora-Regular_1.woff2") format("woff2"),
+        url("Sora/Sora-Regular_1.woff") format("woff");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Sora";
+    src:
+        url("Sora/Sora-SemiBold.woff2") format("woff2"),
+        url("Sora/Sora-SemiBold.woff") format("woff");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Sora";
+    src:
+        url("Sora/Sora-SemiBold_1.woff2") format("woff2"),
+        url("Sora/Sora-SemiBold_1.woff") format("woff");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Sora";
+    src:
+        url("Sora/Sora-SemiBoldItalic.woff2") format("woff2"),
+        url("Sora/Sora-SemiBoldItalic.woff") format("woff");
+    font-weight: 600;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Sora";
+    src:
+        url("Sora/Sora-Thin.woff2") format("woff2"),
+        url("Sora/Sora-Thin.woff") format("woff");
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Sora";
+    src:
+        url("Sora/Sora-Thin_1.woff2") format("woff2"),
+        url("Sora/Sora-Thin_1.woff") format("woff");
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Sora";
+    src:
+        url("Sora/Sora-ThinItalic.woff2") format("woff2"),
+        url("Sora/Sora-ThinItalic.woff") format("woff");
+    font-weight: 100;
+    font-style: italic;
+    font-display: swap;
+}
+/* ========================Open Sans====================== */
+@font-face {
+    font-family: "Open Sans";
+    src:
+        url("OpenSans/OpenSans-Bold.woff2") format("woff2"),
+        url("OpenSans/OpenSans-Bold.woff") format("woff");
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Open Sans";
+    src:
+        url("OpenSans/OpenSans-BoldItalic.woff2") format("woff2"),
+        url("OpenSans/OpenSans-BoldItalic.woff") format("woff");
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Open Sans";
+    src:
+        url("OpenSans/OpenSans-Extrabold.woff2") format("woff2"),
+        url("OpenSans/OpenSans-Extrabold.woff") format("woff");
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Open Sans";
+    src:
+        url("OpenSans/OpenSans-ExtraboldItalic.woff2") format("woff2"),
+        url("OpenSans/OpenSans-ExtraboldItalic.woff") format("woff");
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Open Sans";
+    src:
+        url("OpenSans/OpenSans-Italic.woff2") format("woff2"),
+        url("OpenSans/OpenSans-Italic.woff") format("woff");
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Open Sans";
+    src:
+        url("OpenSans/OpenSans-Light.woff2") format("woff2"),
+        url("OpenSans/OpenSans-Light.woff") format("woff");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Open Sans";
+    src:
+        url("OpenSans/OpenSansLight-Italic.woff2") format("woff2"),
+        url("OpenSans/OpenSansLight-Italic.woff") format("woff");
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Open Sans";
+    src:
+        url("OpenSans/OpenSans.woff2") format("woff2"),
+        url("OpenSans/OpenSans.woff") format("woff");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Open Sans";
+    src:
+        url("OpenSans/OpenSans-Semibold.woff2") format("woff2"),
+        url("OpenSans/OpenSans-Semibold.woff") format("woff");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Open Sans";
+    src:
+        url("OpenSans/OpenSans-SemiboldItalic.woff2") format("woff2"),
+        url("OpenSans/OpenSans-SemiboldItalic.woff") format("woff");
+    font-weight: 600;
+    font-style: italic;
+    font-display: swap;
+}
