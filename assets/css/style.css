@@ -2,6 +2,10 @@
     box-sizing: border-box;
 }
 
+:root {
+    --primary-color: rgba(16, 55, 92, 1);
+}
+
 html {
     font-size: 62.5%;
 }
@@ -10,4 +14,131 @@ body {
     font-size: 1.6rem;
     font-family: Sora, sans-serif;
     font-weight: 600;
+}
+
+/* =================Common================= */
+a {
+    text-decoration: none;
+}
+
+.main-content {
+    width: 1170px;
+    max-width: calc(100% - 48px);
+    margin: 0 auto;
+}
+
+.btn {
+    --height: 60px;
+    display: inline-block;
+    min-width: 205px;
+    line-height: var(--height);
+    border-radius: 99px;
+    font-weight: 400;
+    font-size: 1.8rem;
+    background-color: rgba(46, 128, 206, 1);
+    text-align: center;
+    color: rgba(255, 255, 255, 1);
+    border: 1px solid rgba(46, 128, 206, 1);
+    height: var(--height);
+    cursor: pointer;
+}
+
+/* =================Header================= */
+
+.header {
+    padding-top: 30px;
+    background-color: var(--primary-color);
+    min-height: 100vh;
+}
+
+.header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 1rem;
+    display: inline-flex;
+    position: relative;
+}
+
+.logo__circle::before,
+.logo__circle::after {
+    content: "";
+    display: inline-block;
+    border-radius: 50%;
+}
+
+.logo__circle::before {
+    width: 3em;
+    height: 3em;
+    background-color: rgba(46, 128, 206, 1);
+}
+
+.logo__circle::after {
+    position: absolute;
+    top: 1.1em;
+    left: 1.1em;
+    width: 1.6em;
+    height: 1.6em;
+    background-color: rgba(255, 255, 255, 1);
+}
+
+.logo__text {
+    margin-left: 0.6em;
+    text-align: right;
+    line-height: 1.6em;
+}
+
+.logo__branch {
+    display: block;
+    font-weight: 400;
+    font-size: 1.8em;
+    color: #ffffff;
+}
+
+.logo__branch--small {
+    font-weight: 300;
+    font-size: 1.2em;
+}
+
+.nav__list {
+    display: flex;
+}
+.action__log-in,
+.nav__link {
+    --padding-left: 21px;
+    font-weight: 300;
+    font-size: 1.6rem;
+    color: rgba(201, 210, 218, 1);
+    padding: 8px var(--padding-left);
+}
+
+/* active */
+.nav__link:hover,
+.nav__link--active {
+    position: relative;
+    color: #fff;
+    text-shadow: 1px 0 0 currentColor;
+}
+
+.nav__link--active::before {
+    position: absolute;
+    left: calc(var(--padding-left) / 2);
+    top: 50%;
+    transform: translateY(-50%);
+    content: "";
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    background-color: #fff;
+    border-radius: 50%;
+    margin-right: 6px;
+}
+
+.action__sign-up {
+    font-size: 1.6rem;
+    --height: 44px;
+    min-width: 104px;
 }
