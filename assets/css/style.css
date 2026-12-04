@@ -106,7 +106,7 @@ a {
 .nav__list {
     display: flex;
 }
-.action__log-in,
+.header-action__log-in,
 .nav__link {
     --padding-left: 21px;
     font-weight: 300;
@@ -137,7 +137,13 @@ a {
     margin-right: 6px;
 }
 
-.action__sign-up {
+.header-action {
+    display: flex;
+    align-items: center;
+}
+
+.header-action__sign-up {
+    margin-left: 7px;
     font-size: 1.6rem;
     --height: 44px;
     min-width: 104px;
