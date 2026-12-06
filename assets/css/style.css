@@ -501,3 +501,44 @@ a {
 .member__icon-arrow:last-child {
     rotate: 180deg;
 }
+/* =================Install================= */
+.install {
+    margin-top: 220px;
+}
+
+.install__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 70px;
+    height: 427px;
+    background-color: rgba(46, 128, 206, 1);
+    border-radius: 4px;
+}
+
+.install__img-phone {
+    margin-top: -95px;
+    width: 284px;
+    height: 522px;
+    object-fit: cover;
+    display: block;
+}
+
+.install__content {
+    width: 586px;
+}
+
+.install__heading,
+.install__desc {
+    color: rgba(255, 255, 255, 1);
+}
+
+.install__desc {
+    margin-top: 17px;
+}
+
+.install__row {
+    margin-top: 38px;
+    display: flex;
+    gap: 30px;
+}
