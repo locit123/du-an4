@@ -17,6 +17,14 @@ body {
     font-weight: 600;
 }
 
+input,
+textarea,
+select,
+button {
+    font-family: inherit;
+    font-size: inherit;
+}
+
 /* =================Common================= */
 /* control */
 .control {
@@ -132,6 +140,7 @@ a {
 }
 
 .logo {
+    font-family: sora, sans-serif;
     font-size: 1rem;
     display: inline-flex;
     position: relative;
@@ -686,4 +695,114 @@ a {
 .appointment__desc {
     margin: 18px auto 34px;
     width: 617px;
+}
+/* =================Footer================= */
+.footer {
+    font-family: OpenSans, sans-serif;
+    background-color: rgba(16, 55, 92, 1);
+    padding-top: 100px;
+}
+
+.footer__row {
+    display: grid;
+    grid-template-columns: 1fr 0.4fr 0.4fr 1fr;
+    column-gap: 76px;
+}
+
+.footer__heading {
+    color: rgba(255, 255, 255, 1);
+    margin-bottom: 30px;
+}
+
+.footer__item {
+    margin-bottom: 18px;
+}
+
+.footer__link {
+    font-size: 1.4rem;
+    font-weight: 400;
+    line-height: 1.85;
+    color: rgba(169, 179, 187, 1);
+}
+
+.footer__link:hover {
+    text-decoration: underline;
+}
+
+.footer__desc--weight {
+    width: 273px;
+}
+
+.desc.footer__desc {
+    margin-top: 20px;
+    color: rgba(169, 179, 187, 1);
+}
+
+.footer__social {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 35px;
+}
+
+.footer__social-btn {
+    color: rgba(46, 128, 206, 1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 100%;
+    background-color: rgba(255, 255, 255, 1);
+    transition: 0.25s;
+}
+
+.footer__social-btn:hover {
+    background-color: rgba(46, 128, 206, 1);
+    color: #fff;
+}
+
+.footer-form {
+    margin-top: 16px;
+    display: flex;
+    gap: 10px;
+}
+
+.footer-form__input {
+    width: 212px;
+    height: 46px;
+    border-radius: 4px;
+    background-color: transparent;
+    border: 1px solid rgba(156, 168, 177, 1);
+    outline: none;
+    padding: 0 10px;
+    color: #fff;
+}
+
+.footer-form__input::placeholder {
+    font-weight: 400;
+    font-size: 1.4rem;
+    line-height: 1.85;
+    color: rgba(156, 168, 177, 1);
+}
+
+.footer-form__submit {
+    font-weight: 600;
+    font-size: 1.4rem;
+    line-height: 1.85;
+    min-width: 108px;
+    --height: 46px;
+    border-radius: 4px;
+}
+
+.footer__copyright {
+    border-top: 1px solid rgba(64, 97, 129, 1);
+    padding: 28px 0 40px;
+    text-align: center;
+}
+
+.footer__copyright-text {
+    font-size: 1.4rem;
+    font-weight: 400;
+    line-height: 1.85;
+    color: rgba(170, 179, 186, 1);
 }
